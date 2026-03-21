@@ -96,7 +96,7 @@ export default function AboutSection() {
                 <div className="absolute h-52 w-52 rounded-full bg-lime-400 blur-2xl opacity-40" />
                 <div className="relative h-48 w-48 rounded-full bg-lime-400 flex items-center justify-center shadow-xl border-4 border-white">
                   <img className="text-4xl font-black text-slate-900" src={logo} />
-                    
+
                 </div>
               </motion.div>
 
@@ -136,7 +136,9 @@ export default function AboutSection() {
               {/* CTA */}
               <div className="mt-4">
                 <a
-                  href="#projects"
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2  bg-white border-2 px-6 py-2.5 text-sm font-semibold text-black hover:text-white hover:border-black shadow-md hover:bg-slate-800 transition"
                 >
                   View My Resume →
